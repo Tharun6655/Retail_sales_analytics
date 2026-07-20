@@ -1,0 +1,143 @@
+Retail-Sales-Analytics/
+│
+├── data/
+│   ├── raw/
+│   │   └── retail_sales_dataset.csv
+│   └── processed/
+│
+├── notebooks/
+│   ├── 01_data_cleaning.ipynb
+│   ├── 02_eda.ipynb
+│
+├── python/
+│   └── data_cleaning.py
+│
+├── sql/
+│   ├── create_database.sql
+│   ├── create_table.sql
+│   └── business_queries.sql
+│
+├── powerbi/
+│   └── Retail_Sales_Dashboard.pbix
+│
+├── reports/
+│
+├── images/
+│
+├── README.md
+│
+├── requirements.txt
+│
+└── .gitignore
+
+
+
+
+
+
+Project architecture: 
+
+Raw CSV Dataset
+        │
+        ▼
+Data Cleaning (Python)
+        │
+        ▼
+Feature Engineering
+(New Columns)
+        │
+        ▼
+Load into MySQL
+        │
+        ▼
+SQL Business Analysis
+        │
+        ▼
+Exploratory Data Analysis (Python)
+        │
+        ▼
+Power BI Dashboard
+        │
+        ▼
+Business Insights
+        │
+        ▼
+Business Recommendations
+        │
+        ▼
+GitHub Portfolio
+
+
+
+
+
+EDA
+
+│
+
+├── Part 1
+│      Dataset Overview
+│
+├── Part 2
+│      Univariate Analysis
+│
+├── Part 3
+│      Bivariate Analysis
+│
+├── Part 4
+│      Multivariate Analysis
+│
+├── Part 5
+│      Correlation Analysis
+│
+├── Part 6
+│      Outlier Analysis
+│
+├── Part 7
+│      Business Insights
+│
+└── Part 8
+       Export Images
+
+
+
+
+
+
+
+
+EDA
+
+│
+
+├── Part 1 → Dataset Overview
+│
+├── Part 2 → Univariate Analysis
+│
+├── Part 3 → Bivariate Analysis
+│
+├── Part 4 → Multivariate Analysis
+│
+├── Part 5 → Correlation Analysis
+│
+├── Part 6 → Outlier Analysis
+│
+├── Part 7 → Business Insights
+│
+└── Part 8 → Save Charts
+
+
+
+| Section           | Visuals |
+| ----------------- | ------- |
+| Sales Analysis    | 6       |
+| Customer Analysis | 5       |
+| Product Analysis  | 5       |
+| Region Analysis   | 4       |
+| Time Analysis     | 5       |
+| Correlation       | 2       |
+| Outliers          | 3       |
+
+
+
+
