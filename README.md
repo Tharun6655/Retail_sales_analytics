@@ -349,10 +349,3 @@ The Power BI dashboard consists of **3 interactive pages**.
 # 👨‍💻 Author
 
 **Tharun O A**
-
-- GitHub: https://github.com/YOUR_GITHUB_USERNAME
-- LinkedIn: https://linkedin.com/in/YOUR_LINKEDIN_USERNAME
-
----
-
-# ⭐ If you found this project useful, consider giving it a star!
