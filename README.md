@@ -346,11 +346,18 @@ The Power BI dashboard consists of **3 interactive pages**.
 
 ---
 outputs 
+
+
+
 <img width="633" height="354" alt="rsop1" src="https://github.com/user-attachments/assets/0062215d-6fdc-47d0-ab1c-631a2a4c2c40" />
 
 <img width="634" height="353" alt="rsop2" src="https://github.com/user-attachments/assets/1987b8e0-581e-4934-9783-7207d1e1c181" />
 
 <img width="637" height="357" alt="rsop3" src="https://github.com/user-attachments/assets/476e530c-6983-4da6-8aec-34071734376f" />
+
+
+
+
 
 
 # 👨‍💻 Author
